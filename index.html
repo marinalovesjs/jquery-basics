@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Практика: основы jQuery</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Подключаем jQuery через CDN -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <!-- Наш скрипт -->
+  <script src="script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1 id="title">Практика jQuery: мини-панель управления</h1>
+    <p id="description">
+      Нажимай на кнопки ниже и смотри, как jQuery меняет текст, стили и элементы на странице.
+    </p>
+
+    <div class="buttons">
+      <button id="changeTextBtn">Изменить заголовок</button>
+      <button id="toggleDescBtn">Скрыть/показать описание</button>
+      <button id="addItemBtn">Добавить пункт в список</button>
+    </div>
+
+    <ul id="items">
+      <li class="item">Элемент 1</li>
+      <li class="item">Элемент 2</li>
+      <li class="item">Элемент 3</li>
+    </ul>
+
+    <p class="hint">
+      Кликни по любому элементу списка — он будет подсвечиваться. Ещё раз клик — подсветка пропадёт.
+    </p>
+  </div>
+</body>
+</html>
